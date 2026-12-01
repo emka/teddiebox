@@ -2,7 +2,7 @@
   description = "teddiebox — embassy-rs firmware for the ESP32 Toniebox";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
     # Only for espflash: the stable branch's release sends the stub's
     # flash-finish command malformed, which leaves this board, whose reset
     # lines are not wired, unresponsive after every flash.
